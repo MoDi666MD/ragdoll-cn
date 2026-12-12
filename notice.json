@@ -1,0 +1,14 @@
+{
+  "versionCode": 10546,
+  "versionName": "1.5.0",
+  "force": false,
+  "updateUrl": "https://github.com/MoDi666MD/ragdoll-cn/releases",
+  "updateText": "",
+  "notice": {
+    "id": 3,
+    "title": "更新公告",
+    "text": "1.5.0 二改版已更新。\n\n· 单指也能拖动画面（设置里可关）\n· 新增 6 把枪、3 辆车、3 个超能力\n· 新增丧尸 / 奔尸投放、急救包\n· 删除工具改名：滑动删除 / 点击删除\n\n有问题请到群里反馈。",
+    "btn": "知道了",
+    "repeat": false
+  }
+}
